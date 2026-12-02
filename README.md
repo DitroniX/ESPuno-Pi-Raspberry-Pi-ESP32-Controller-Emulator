@@ -10,7 +10,7 @@ The **ESPuno Pi**, is a pin compatible Raspberry Pi ESP32 Controller and Emulato
 [![KickStarter](https://github.com/DitroniX/DitroniX/blob/main/Files/KickStarter-SupportUs.png 'KickStarter')](https://www.kickstarter.com/profile/ditronix/created)
 
 
-![ESPuno Pi - Espressif MCUs](https://github.com/DitroniX/DitroniX/blob/main/Files/ESPuno%20Pi%20-Block%20Diagram%20-%20PreRelease%20Information.jpg)
+[ESPuno Pi features and block diagram (PDF)](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20-%20Features%20Block%20Diagram%20-%20PreRelease%20Information.pdf)
 
 A number of features have been included on the board in order to make this as flexible as possible for the STEM and maker community and also Multimedia users.
 
