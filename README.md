@@ -49,7 +49,7 @@ The below is a preliminary overview to the two **ESPuno Pi** variants.
 ![ESPuno Pi P4](https://github.com/DitroniX/ESPuno-Pi-Raspberry-Pi-ESP32-Controller-Emulator/blob/main/Datasheets%20and%20Information/ditronix.net%20ESPuno%20Pi%20-%20ESP32-P4.png)
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
