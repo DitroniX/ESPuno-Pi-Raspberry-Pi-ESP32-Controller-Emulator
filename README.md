@@ -49,7 +49,7 @@ The below is a preliminary overview to the two **ESPuno Pi** variants.
 ![ESPuno Pi P4](https://github.com/DitroniX/ESPuno-Pi-Raspberry-Pi-ESP32-Controller-Emulator/blob/main/Datasheets%20and%20Information/ditronix.net%20ESPuno%20Pi%20-%20ESP32-P4.png)
 ## Purchase
 
-Browse DitroniX boards and accessories through the online shop or eBay store.
+Check the DitroniX website for ESPuno Pi boards, kit options and compatible accessories. Check the eBay store for current listings.
 
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
